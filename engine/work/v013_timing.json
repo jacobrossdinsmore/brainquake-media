@@ -1,0 +1,44 @@
+[
+ {
+  "i": 0,
+  "start": 0.3,
+  "dur": 3.3706666666666667,
+  "text": "The clocks flying over your head... run faster than yours."
+ },
+ {
+  "i": 1,
+  "start": 4.070666666666667,
+  "dur": 3.84,
+  "text": "These are GPS satellites, twenty thousand kilometers up."
+ },
+ {
+  "i": 2,
+  "start": 8.260666666666665,
+  "dur": 3.8186666666666667,
+  "text": "Their speed slows their clocks by about seven microseconds a day."
+ },
+ {
+  "i": 3,
+  "start": 12.429333333333332,
+  "dur": 3.1786666666666665,
+  "text": "But weaker gravity up there speeds them up by forty-five."
+ },
+ {
+  "i": 4,
+  "start": 16.058,
+  "dur": 3.3066666666666666,
+  "text": "So every day, they gain thirty-eight millionths of a second."
+ },
+ {
+  "i": 5,
+  "start": 19.814666666666668,
+  "dur": 6.613333333333333,
+  "text": "It sounds like nothing. But if nobody corrected it... your location could drift about ten kilometers every day."
+ },
+ {
+  "i": 6,
+  "start": 27.028,
+  "dur": 2.9226666666666667,
+  "text": "Follow Brainquake for more facts that break your brain."
+ }
+]

@@ -1,0 +1,5 @@
+__pycache__/
+engine/work/*.wav
+engine/work/*.mp4
+engine/work/*.jpg
+engine/work/*.log
