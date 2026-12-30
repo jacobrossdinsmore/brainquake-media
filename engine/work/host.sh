@@ -8,7 +8,7 @@ if [ "$1" = put ]; then mkdir videos; F=$(python3 -c "import json;print([q['file
 git -c user.name="$(git -C /home/claude/brainquake-media config user.name)" commit -q --allow-empty -m "$MSG
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
-Claude-Session: https://claude.ai/code/session_01NfWLzGxfV6YshgRAtrnYGV
+Claude-Session: https://claude.ai/code/session_01NfWLzGxfV6YshgRAtrnYGV"
 git push -q -f origin HEAD:media 2>&1 | grep -v -e negotiation -e acknowledgments || true
 cd /home/claude/brainquake-media; git worktree remove --force "$T"; git branch -D -q tmp-media 2>/dev/null || true
 sleep 4; U=https://raw.githubusercontent.com/jacobrossdinsmore/brainquake-media/media/videos/bq$2.mp4
